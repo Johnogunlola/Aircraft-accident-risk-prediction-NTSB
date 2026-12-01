@@ -253,6 +253,8 @@ Gradient Boosting gives the best class-balanced performance. RF and ET reach hig
 5. **IMC is rarer but more severe.** Instrument Meteorological Conditions are less frequent yet are associated with higher average severity.
 
 <img width="513" height="352" alt="Picture2" src="https://github.com/user-attachments/assets/cfb9612e-208c-4311-a728-a1bbdf963ea0" />
+<img width="813" height="576" alt="image" src="https://github.com/user-attachments/assets/eeca0518-d241-4112-9209-af563d09c8f6" />
+<img width="654" height="476" alt="image" src="https://github.com/user-attachments/assets/2c1b2248-7ee1-4e7e-bb10-d9d78e2accf6" />
 
 ### Model findings
 
