@@ -1,4 +1,3 @@
-[README_aircraft_accident.md](https://github.com/user-attachments/files/35692435/README_aircraft_accident.md)
 # Algorithmic Aircraft Accident Analysis Using Machine Learning for Predictive Risk Management
 Temporally validated ML benchmark on 17,089 NTSB accident records (2015–2025), with an interpretable RiskScore and a human-in-the-loop risk management framework.
 
